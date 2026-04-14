@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- SEO Meta Tags -->
+<meta name="description" content="TypingMaster is a free online typing practice tool to improve your typing speed, accuracy, and skills with different levels and timers.">
+<meta name="keywords" content="typing test, typing master, typing practice, improve typing speed, online typing tool, typing accuracy test">
+<meta name="author" content="Saqib Khan">
+<meta name="robots" content="index, follow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Title -->
+  <title>Typing Master</title>
+
+  <!-- Logo -->
+  <link rel="icon" type="image/png" href="Logo.png" />
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo-area">
+    <img src="Logo.png" alt="TypingMaster Logo" class="logo">
+    <h1>TypingMaster</h1>
+  </div>
+  <button id="themeToggle" class="theme-btn">🌙</button>
+</header>
+
+<main class="main">
+
+  <div class="card">
+
+    <div class="top-stats">
+      <div class="stat-box">
+        <span>Time</span>
+        <strong id="time">00:00</strong>
+      </div>
+      <div class="stat-box">
+        <span>Progress</span>
+        <strong id="progress">0%</strong>
+      </div>
+      <div class="stat-box">
+        <span>Accuracy</span>
+        <strong id="accuracy">100%</strong>
+      </div>
+    </div>
+
+    <div class="controls">
+      <select id="level">
+        <option value="basic">Basic</option>
+        <option value="intermediate">Intermediate</option>
+        <option value="advanced">Advanced</option>
+      </select>
+
+      <select id="timeSelect">
+        <option value="30">30 sec</option>
+        <option value="60">1 min</option>
+        <option value="120">2 min</option>
+        <option value="180">3 min</option>
+        <option value="300">5 min</option>
+      </select>
+
+      <button class="btn primary" onclick="startTest()">Start</button>
+      <button class="btn ghost" onclick="resetTest()">Reset</button>
+    </div>
+
+    <div id="textDisplay" class="text-display"></div>
+    <textarea id="input" placeholder="Start typing..." disabled></textarea>
+
+  </div>
+
+</main>
+
+<footer class="footer">
+  <p>© 2026 TypingMaster</p>
+  <p class="credit">
+    Developed by 
+    <a href="https://www.linkedin.com/in/saqibzahoor" target="_blank">
+      SAQIB KHAN
+    </a>
+  </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
